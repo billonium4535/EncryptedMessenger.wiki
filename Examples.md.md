@@ -1,10 +1,20 @@
 # Examples
 
+1. [Android](#1-android)  
+2. [Config](#2-config)  
 3. [Windows](#3-windows)  
 3.1. [client.py](#31-clientpy)  
 3.2. [client_gui.py](#32-client_guipy)  
 3.3. [encryption_utils.py](#33-encryption_utilspy)  
 3.4. [helper_functions.py](#34-helper_functionspy)  
+
+---
+
+## 1. Android
+
+---
+
+## 2. Config
 
 ---
 
