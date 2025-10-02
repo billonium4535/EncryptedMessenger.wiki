@@ -31,5 +31,5 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[/encryption_utils.py](encryption_utils.md)  
 &nbsp;&nbsp;&nbsp;&nbsp;[/helper_functions.py](helper_functions.md)  
 &nbsp;&nbsp;&nbsp;&nbsp;[/login_GUI.py](login_GUI.md)  
-[/server.py](server.md)  
-[Examples](Examples.md)
+[/server.py](server.md) **WIP**  
+[Examples](Examples.md) **WIP**
