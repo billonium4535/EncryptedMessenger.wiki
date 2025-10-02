@@ -4,21 +4,11 @@ To allow the project to run, some settings and variables need adding/changing.
 
 ## Android
 
-### `/Android/app/build.gradle.kts`
-In the file `build.gradle.kts`, you need to add the following `buildConfigField`'s to the `defaultConfig` under `android`. (Changing `PUT_VALUE_HERE` to your values):
-```kotlin
-buildConfigField("String", "SERVER_IP", "\"PUT_VALUE_HERE\"")
-buildConfigField("int", "SERVER_PORT", "PUT_VALUE_HERE")
-buildConfigField("String", "MESSAGE_PREFIX", "\"PUT_VALUE_HERE\"")
-buildConfigField("String", "AAD_STR", "\"PUT_VALUE_HERE\"")
-```
+### `/Android/app/signing.properties.template`
+Add your signing properties and rename the file to `signing.properties`.
 
-Next in `build.gradle.kts`, you need to enable the build feature `buildConfig` by adding the following in `android` after the `defaultConfig` field:
-```kotlin
-buildFeatures {
-    buildConfig = true
-}
-```
+### `/Android/app/src/main/assets/config.properties.template`
+Add your details and rename the file to `config.properties`.
 
 ---
 
