@@ -110,3 +110,12 @@ GUI_TITLE = config_parser("./Config/client_config.ini", "GUI", "TITLE")
 5. Use the **LoginActivity** to enter a username, room, and password. The app will validate inputs using `ValidationHelper` before connecting.
 
 ### 3.2. Windows
+1. Install dependencies:
+```bash
+pip install -r requirements.txt
+```
+2. Create the `client_config.ini` file as shown [here](Contributing.md#windowsconfigclient_configini).
+3. Run the client:
+```bash
+python login_GUI.py
+```
