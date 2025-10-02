@@ -1,10 +1,10 @@
 # Examples
 
 1. Windows  
-1.1. [client.py](#1.1.-client.py)  
-1.2. [client_gui.py](#1.2.-client_gui.py)  
-1.3. [encryption_utils.py](#1.3.-encryption_utils.py)  
-1.4. [helper_functions.py](#1.4.-helper_functions.py)  
+1.1. [client.py](#11-client.py)  
+1.2. [client_gui.py](#12-client_gui.py)  
+1.3. [encryption_utils.py](#13-encryption_utils.py)  
+1.4. [helper_functions.py](#14-helper_functions.py)  
 
 ---
 
