@@ -1,7 +1,7 @@
 ## [Home](Home.md)
 [/Android/](Android.md)  
 &nbsp;&nbsp;&nbsp;&nbsp;/app/src/main/  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/app/src/main/java/com/example/encryptedmessenger/  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/java/com/example/encryptedmessenger/  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 [/EncryptionHelper.java](encryptionhelper.md)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
