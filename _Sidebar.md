@@ -30,4 +30,5 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[/helper_functions.py](helper_functions.md)  
 &nbsp;&nbsp;&nbsp;&nbsp;[/login_GUI.py](login_GUI.md)  
 [/server.py](server.md)  
-[Examples](Examples.md) **WIP**
+[Examples](Examples.md) **WIP**  
+[Contributing](Contributing.md)
