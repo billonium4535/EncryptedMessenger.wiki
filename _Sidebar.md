@@ -24,7 +24,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[/client_config.ini](client_config.md) **WIP**  
 [/Windows/](Windows.md)  
 &nbsp;&nbsp;&nbsp;&nbsp;/Config/  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[/config_reader.py](config_reader.md) **WIP**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[/config_reader.py](config_reader.md)  
 &nbsp;&nbsp;&nbsp;&nbsp;[/build.py](build.md)  
 &nbsp;&nbsp;&nbsp;&nbsp;[/client.py](client.md)  
 &nbsp;&nbsp;&nbsp;&nbsp;[/client_GUI.py](client_GUI.md)  
