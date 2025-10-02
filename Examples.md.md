@@ -46,9 +46,9 @@ print(length_validate("John123", 2))           # False
 
 ### 2.5. config_reader.py
 ```python
-SERVER_IP = config_parser("../Config/client_config.ini", "DEFAULT", "IP_ADDRESS")
-SERVER_PORT = config_parser("../Config/client_config.ini", "DEFAULT", "PORT")
-GUI_TITLE = config_parser("../Config/client_config.ini", "GUI", "TITLE")
+SERVER_IP = config_parser("./Config/client_config.ini", "DEFAULT", "IP_ADDRESS")
+SERVER_PORT = config_parser("./Config/client_config.ini", "DEFAULT", "PORT")
+GUI_TITLE = config_parser("./Config/client_config.ini", "GUI", "TITLE")
 ```
 
 ---
