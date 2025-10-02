@@ -1,5 +1,6 @@
 # Contributing
-To allow the project to run, some settings and variables need adding/changing.
+To allow the project to run, some settings and variables need adding/changing.  
+[How to run](Examples.md#3-how-to-run) is explained here.
 
 ## Android
 
