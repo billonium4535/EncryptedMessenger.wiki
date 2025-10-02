@@ -104,7 +104,7 @@ GUI_TITLE = config_parser("./Config/client_config.ini", "GUI", "TITLE")
 
 ### 3.1. Android
 1. Open the Android project in **Android Studio**.
-2. Modify the `build.gradle.kts` file as shown [here](Contributing.md##androidappbuildgradlekts).
+2. Modify the `build.gradle.kts` file as shown [here](Contributing.md#androidappbuildgradlekts).
 3. Connect a physical device or start an emulator.
 4. Build and run the app (`Run > Run 'app'`).
 5. Use the **LoginActivity** to enter a username, room, and password. The app will validate inputs using `ValidationHelper` before connecting.
