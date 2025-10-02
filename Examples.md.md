@@ -7,6 +7,7 @@
 3.2. [client_gui.py](#32-client_guipy)  
 3.3. [encryption_utils.py](#33-encryption_utilspy)  
 3.4. [helper_functions.py](#34-helper_functionspy)  
+4. [Server](4-server)  
 
 ---
 
@@ -48,3 +49,7 @@ print(length_validate("John123", 20))          # True
 print(input_validate("John123!", "username"))  # False
 print(length_validate("John123", 2))           # False
 ```
+
+---
+
+## 4. Server
