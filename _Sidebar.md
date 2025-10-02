@@ -3,28 +3,28 @@
 &nbsp;&nbsp;&nbsp;&nbsp;/app/src/main/  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/java/.../encryptedmessenger/  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[/EncryptionHelper.java](encryptionhelper.md)  
+[/EncryptionHelper.java](encryptionhelper.md) **WIP**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[/LoginActivity.java](loginactivity.md)  
+[/LoginActivity.java](loginactivity.md) **WIP**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[/MainActivity.java](mainactivity.md)  
+[/MainActivity.java](mainactivity.md) **WIP**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[/ValidationHelper.java](validationhelper.md)  
+[/ValidationHelper.java](validationhelper.md) **WIP**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/res/layout/  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[activity_login.xml](activity_login.md)  
+[activity_login.xml](activity_login.md) **WIP**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[activity_main.xml](activity_main.md)  
+[activity_main.xml](activity_main.md) **WIP**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/res/values/  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[colors.xml](colors.md)  
+[colors.xml](colors.md) **WIP**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[strings.xml](strings.md)  
+[strings.xml](strings.md) **WIP**  
 [/Config/](Config.md)  
-&nbsp;&nbsp;&nbsp;&nbsp;[/client_config.ini](client_config.md)  
+&nbsp;&nbsp;&nbsp;&nbsp;[/client_config.ini](client_config.md) **WIP**  
 [/Windows/](Windows.md)  
 &nbsp;&nbsp;&nbsp;&nbsp;/Config/  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[/config_reader.py](config_reader.md)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[/config_reader.py](config_reader.md) **WIP**  
 &nbsp;&nbsp;&nbsp;&nbsp;[/build.py](build.md)  
 &nbsp;&nbsp;&nbsp;&nbsp;[/client.py](client.md)  
 &nbsp;&nbsp;&nbsp;&nbsp;[/client_GUI.py](client_GUI.md)  
