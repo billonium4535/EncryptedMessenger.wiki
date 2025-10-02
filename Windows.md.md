@@ -6,4 +6,4 @@ This project is split into 3 sections:
 3. The server
 
 This section of the Wiki is for the windows application  
-Windows examples can be found [here](Examples.md).
+Windows examples can be found [here](Examples.md)
