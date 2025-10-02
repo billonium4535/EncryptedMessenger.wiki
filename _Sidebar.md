@@ -3,11 +3,11 @@
 &nbsp;&nbsp;&nbsp;&nbsp;/app/src/main/  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/java/.../encryptedmessenger/  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[/EncryptionHelper.java](encryptionhelper.md) **WIP**  
+[/EncryptionHelper.java](encryptionhelper.md)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[/LoginActivity.java](loginactivity.md) **WIP**  
+[/LoginActivity.java](loginactivity.md)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[/MainActivity.java](mainactivity.md) **WIP**  
+[/MainActivity.java](mainactivity.md)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 [/ValidationHelper.java](validationhelper.md) **WIP**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/res/layout/  
