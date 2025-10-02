@@ -1,8 +1,35 @@
 ## [Home](Home.md)
-1. [/Windows/](Windows.md)  
-1.1. [/build.py](build.md)  
-1.2. [/client.py](client.md)  
-1.3. [/client_GUI.py](client_GUI.md)  
-1.4. [/encryption_utils.py](encryption_utils.md)  
-1.5. [/helper_functions.py](helper_functions.md)  
-1.6. [/login_GUI.py](login_GUI.md)  
+[/Android/](Android.md)  
+&nbsp;&nbsp;&nbsp;&nbsp;/app/src/main/  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/app/src/main/java/com/example/encryptedmessenger/  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+[/EncryptionHelper.java](encryptionhelper.md)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+[/LoginActivity.java](loginactivity.md)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+[/MainActivity.java](mainactivity.md)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+[/ValidationHelper.java](validationhelper.md)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/res/layout/  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+[activity_login.xml](activity_login.md)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+[activity_main.xml](activity_main.md)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/res/values/  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+[colors.xml](colors.md)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+[strings.xml](strings.md)  
+[/Config/](Config.md)  
+&nbsp;&nbsp;&nbsp;&nbsp;[/client_config.ini](client_config.md)  
+[/Windows/](Windows.md)  
+&nbsp;&nbsp;&nbsp;&nbsp;/Config/  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[/config_reader.py](config_reader.md)  
+&nbsp;&nbsp;&nbsp;&nbsp;[/build.py](build.md)  
+&nbsp;&nbsp;&nbsp;&nbsp;[/client.py](client.md)  
+&nbsp;&nbsp;&nbsp;&nbsp;[/client_GUI.py](client_GUI.md)  
+&nbsp;&nbsp;&nbsp;&nbsp;[/encryption_utils.py](encryption_utils.md)  
+&nbsp;&nbsp;&nbsp;&nbsp;[/helper_functions.py](helper_functions.md)  
+&nbsp;&nbsp;&nbsp;&nbsp;[/login_GUI.py](login_GUI.md)  
+[/server.py](server.md)  
+[Examples](Examples.md)
