@@ -5,4 +5,5 @@ This project is split into 3 sections:
 2. The android application
 3. The server
 
-This section of the Wiki is for the windows application
+This section of the Wiki is for the windows application  
+Windows examples can be found [here](Examples.md).
