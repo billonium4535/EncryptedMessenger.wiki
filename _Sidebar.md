@@ -1,4 +1,4 @@
-## [Home](./)
+## [Home](.)
 [/Android/](Android.md)  
 &nbsp;&nbsp;&nbsp;&nbsp;/app/src/main/  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/java/.../encryptedmessenger/  
