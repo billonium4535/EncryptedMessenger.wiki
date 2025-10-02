@@ -6,6 +6,7 @@
 2.2. [client_gui.py](#22-client_guipy)  
 2.3. [encryption_utils.py](#23-encryption_utilspy)  
 2.4. [helper_functions.py](#24-helper_functionspy)  
+2.5. [config_reader.py](#25-config_readerpy)  
 
 ---
 
