@@ -30,7 +30,7 @@ client.disconnect()
 
 ### 3.2. client_gui.py
 ```python
-EncryptedMessengerGUI(chat_window, username, room, password, on_close=self.root.deiconify)
+EncryptedMessengerGUI(chat_window, username, room, password, deiconify)
 ```
 
 ### 3.3. encryption_utils.py
