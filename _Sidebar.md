@@ -20,7 +20,6 @@
 [colors.xml](colors.md) **WIP**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 [strings.xml](strings.md) **WIP**  
-[/Config/](Config.md)  
 &nbsp;&nbsp;&nbsp;&nbsp;[/client_config.ini](client_config.md) **WIP**  
 [/Windows/](Windows.md)  
 &nbsp;&nbsp;&nbsp;&nbsp;/Config/  
