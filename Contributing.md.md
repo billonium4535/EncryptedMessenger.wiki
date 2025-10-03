@@ -14,17 +14,5 @@ Add your details and rename the file to `config.properties`.
 
 ## Windows
 
-### `/Windows/Config/client_config.ini`
-Create the file `client_config.ini` under `/Windows/Config/`.  
-In the file, put the following code. (Changing `PUT_VALUE_HERE` to your values):
-
-```ini
-[DEFAULT]
-IP_ADDRESS = PUT_VALUE_HERE
-PORT = PUT_VALUE_HERE
-ADDITIONAL_AUTHENTICATED_DATA = PUT_VALUE_HERE
-MESSAGE_PREFIX = PUT_VALUE_HERE
-
-[GUI]
-TITLE = PUT_VALUE_HERE
-```
+### `/Windows/Config/client_config.ini.template`
+Add your details and settings to the file and rename it to `client_config.ini`.
