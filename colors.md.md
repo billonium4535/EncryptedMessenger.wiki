@@ -1,15 +1,4 @@
 # colors.xml
 
 **Purpose:**  
-
----
-
-## Key Features
-
----
-
-## Important Classes & Functions
-
----
-
-## Flow
+Defines the colour palette for consistent styling.
