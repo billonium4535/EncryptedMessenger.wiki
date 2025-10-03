@@ -17,11 +17,11 @@
 [activity_main.xml](activity_main.md)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/res/values/  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[colors.xml](colors.md) **WIP**  
+[colors.xml](colors.md)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[strings.xml](strings.md) **WIP**  
+[strings.xml](strings.md)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[themes.xml](themes.md) **WIP**  
+[themes.xml](themes.md)  
 [/Windows/](Windows.md)  
 &nbsp;&nbsp;&nbsp;&nbsp;/Config/  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[/config_reader.py](config_reader.md)  
